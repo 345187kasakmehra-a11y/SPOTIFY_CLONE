@@ -1,0 +1,281 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#000;
+    color:white;
+}
+
+/* Layout */
+
+.container{
+    display:flex;
+    height:90vh;
+}
+
+/* Sidebar */
+
+.sidebar{
+
+    width:240px;
+
+    background:#121212;
+
+    padding:20px;
+
+}
+
+.logo{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:10px;
+
+    font-size:24px;
+
+    margin-bottom:40px;
+
+}
+
+.logo i{
+
+    color:#1DB954;
+
+    font-size:40px;
+
+}
+
+.sidebar ul{
+
+    list-style:none;
+
+}
+
+.sidebar li{
+
+    padding:15px 0;
+
+    font-size:18px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.sidebar li:hover{
+
+    color:#1DB954;
+
+}
+
+/* Main */
+
+.main{
+
+    flex:1;
+
+    background:#181818;
+
+    padding:30px;
+
+    overflow:auto;
+
+}
+
+.main h2{
+
+    margin-bottom:25px;
+
+}
+
+/* Playlist Cards */
+
+.playlist-container{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+
+    gap:20px;
+
+}
+
+.card{
+
+    background:#282828;
+
+    padding:15px;
+
+    border-radius:12px;
+
+    transition:.3s;
+
+    cursor:pointer;
+
+}
+
+.card:hover{
+
+    background:#333;
+
+    transform:scale(1.05);
+
+}
+
+.card img{
+
+    width:100%;
+
+    border-radius:10px;
+
+}
+
+.card h3{
+
+    margin-top:10px;
+
+}
+
+.card p{
+
+    margin-top:8px;
+
+    color:#b3b3b3;
+
+    font-size:14px;
+
+}
+
+/* Playbar */
+
+.playbar{
+
+    height:10vh;
+
+    background:#181818;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:15px 30px;
+
+    border-top:1px solid #333;
+
+}
+
+/* Song */
+
+.song-info{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+}
+
+.song-info img{
+
+    width:60px;
+
+    height:60px;
+
+    border-radius:8px;
+
+}
+
+/* Controls */
+
+.controls{
+
+    display:flex;
+
+    flex-direction:column;
+
+    align-items:center;
+
+}
+
+.player-contrls{
+    
+    display:flex;
+    align-items:center;
+    justify-content: center;
+    gap:25px;
+    margin-bottom: 10px;
+
+
+}
+
+.controls i{
+
+    margin:0 10px;
+
+    cursor:pointer;
+
+    font-size:22px;
+
+}
+
+.play{
+
+    color:#1DB954;
+
+    font-size:35px;
+
+}
+
+.progress{
+
+    width:350px;
+
+    height:5px;
+
+    background:#555;
+
+    border-radius:20px;
+
+    margin-top:10px;
+
+}
+
+.progress-bar{
+
+    width:40%;
+
+    height:100%;
+
+    background:#1DB954;
+
+    border-radius:20px;
+
+}
+
+/* Volume */
+
+.volume{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:10px;
+
+}
+
+.volume input{
+
+    width:120px;
+
+}
